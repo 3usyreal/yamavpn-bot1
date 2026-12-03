@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -43,7 +44,7 @@
 <script>
 (function () {
   // Адрес подписки передаётся во фрагменте (#...): он не уходит на сервер.
-  var ALLOWED_HOSTS = ["h1clayd.click", "yamavpn.duckdns.org"];   // разрешённые домены подписок (с поддоменами)
+  var ALLOWED_HOSTS = ["h1clayd.click", "yamavpn.duckdns.org", "yamasub.duckdns.org"];
   var NAME = "YamaVPN";
   var APPS = {
     karing: { title: "Karing", link: function (u) { return "karing://install-config?url=" + encodeURIComponent(u) + "&name=" + encodeURIComponent(NAME); } },
@@ -89,3 +90,4 @@
 </script>
 </body>
 </html>
+
